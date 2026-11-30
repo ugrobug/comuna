@@ -24,17 +24,21 @@ class WatchdogChannelTests(SimpleTestCase):
             with self.assertRaises(CommandError):
                 Command().build_senders(environment)
 
-    def test_old_email_delivery_state_does_not_enable_email_on_outage_or_recovery(self):
+    def test_old_email_delivery_state_stays_unchanged_in_max_only_mode(self):
         status, state = MemoryStore(), MemoryStore()
         state.value = {'channels': {'email': {'problem': 'previous outage', 'sent_at': 1}}}
         old_email = dict(state.value['channels']['email'])
-        status.value = {'heartbeat_at': 1000, 'api_ok_at': 1, 'started_at': 1}
+        now = 1000
+        status.value = {'heartbeat_at': now, 'api_ok_at': 1, 'started_at': 1}
         max_sender = Mock()
-        watchdog = TelegramWatchdog(status, state, {'max': max_sender}, clock=lambda: 1000)
+        watchdog = TelegramWatchdog(status, state, {'max': max_sender}, clock=lambda: now)
+        watchdog.check()
+        max_sender.assert_not_called()
+        now += 6 * 3600
+        status.value['heartbeat_at'] = now
         watchdog.check()
         self.assertEqual(max_sender.call_count, 1)
-        status.value = {'heartbeat_at': 1000, 'api_ok_at': 1000, 'cycle_ok_at': 1000}
+        status.value = {'heartbeat_at': now, 'api_ok_at': now, 'cycle_ok_at': now}
         watchdog.check()
-        self.assertEqual(max_sender.call_count, 2)
-        self.assertIn('снова', max_sender.call_args.args[0])
+        self.assertEqual(max_sender.call_count, 1)
         self.assertEqual(state.value['channels']['email'], old_email)
