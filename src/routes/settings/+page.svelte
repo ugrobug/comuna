@@ -458,12 +458,11 @@
               siteUser={$siteUser}
               bind:displayName={siteProfileDisplayName}
               bind:bio={siteProfileBio}
-              bind:avatarUrl={siteProfileAvatarUrl}
+              avatarUrl={siteProfileAvatarUrl}
               bind:email={siteProfileEmail}
               saving={siteProfileSaving}
               uploading={siteProfileAvatarUploading}
               on:avatarSelected={(event) => onSiteProfileAvatarSelected(event.detail)}
-              on:clearAvatar={() => (siteProfileAvatarUrl = '')}
               on:externalLinked={() => refreshSiteUser().catch(() => {})}
               on:save={saveSiteProfileSettings}
             />

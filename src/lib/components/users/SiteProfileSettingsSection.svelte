@@ -1,6 +1,7 @@
 <script lang="ts">
   import TelegramLoginButton from '$lib/components/auth/TelegramLoginButton.svelte'
   import VkLoginButton from '$lib/components/auth/VkLoginButton.svelte'
+  import SiteProfileAvatar from './SiteProfileAvatar.svelte'
   import type { SiteUser } from '$lib/siteAuth'
   import { t } from '$lib/translations'
   import { Button, TextInput } from 'mono-svelte'
@@ -15,21 +16,9 @@
   export let uploading = false
 
   const dispatch = createEventDispatcher<{
-    avatarSelected: File
-    clearAvatar: void
     externalLinked: void
     save: void
   }>()
-
-  let fileInput: HTMLInputElement | null = null
-
-  const onFileChange = (event: Event) => {
-    const input = event.currentTarget as HTMLInputElement | null
-    const file = input?.files?.[0]
-    if (!file) return
-    dispatch('avatarSelected', file)
-    if (input) input.value = ''
-  }
 
   const onExternalLinked = () => {
     dispatch('externalLinked')
@@ -42,25 +31,15 @@
   </div>
 
   <div class="flex flex-col sm:flex-row gap-4 items-start">
-    <div class="w-20 h-20 rounded-full overflow-hidden border border-slate-200 dark:border-zinc-800 bg-slate-100 dark:bg-zinc-800 shrink-0">
-      {#if avatarUrl}
-        <img src={avatarUrl} alt={$t('settings.siteProfile.avatarAlt')} class="w-full h-full object-cover" />
-      {:else}
-        <div class="w-full h-full grid place-items-center text-lg font-semibold text-slate-500 dark:text-zinc-400">
-          {(siteUser?.display_name || siteUser?.username || '?').slice(0, 1).toUpperCase()}
-        </div>
-      {/if}
-    </div>
+    <SiteProfileAvatar
+      {avatarUrl}
+      {saving}
+      {uploading}
+      initial={(siteUser?.display_name || siteUser?.username || '?').slice(0, 1).toUpperCase()}
+      on:avatarSelected
+    />
 
     <div class="flex-1 min-w-0 flex flex-col gap-3">
-      <input
-        bind:this={fileInput}
-        type="file"
-        accept="image/*"
-        class="hidden"
-        on:change={onFileChange}
-      />
-
       <TextInput
         bind:value={displayName}
         label={$t('settings.siteProfile.displayNameLabel')}
@@ -106,32 +85,12 @@
       </div>
 
       <div class="flex flex-wrap items-center gap-2">
-        <Button
-          size="sm"
-          on:click={() => fileInput?.click()}
-          disabled={saving || uploading}
-        >
-          {avatarUrl ? $t('settings.siteProfile.replaceAvatar') : $t('settings.siteProfile.uploadAvatar')}
-        </Button>
-        {#if avatarUrl}
-          <Button
-            size="sm"
-            color="ghost"
-            on:click={() => dispatch('clearAvatar')}
-            disabled={saving || uploading}
-          >
-            {$t('settings.siteProfile.clearAvatar')}
-          </Button>
-        {/if}
-        {#if uploading}
-          <span class="text-xs text-slate-500 dark:text-zinc-400">{$t('settings.siteProfile.loading')}</span>
-        {/if}
-      </div>
-
-      <div class="flex flex-wrap items-center gap-2">
         <Button on:click={() => dispatch('save')} disabled={saving || uploading}>
           {saving ? $t('settings.siteProfile.saving') : $t('settings.siteProfile.save')}
         </Button>
+        {#if uploading}
+          <span role="status" class="text-xs text-slate-500 dark:text-zinc-400">{$t('settings.siteProfile.loading')}</span>
+        {/if}
         <div class="text-xs text-slate-500 dark:text-zinc-400">
           {$t('settings.siteProfile.loginImmutablePrefix')} @{siteUser?.username ?? ''} {$t('settings.siteProfile.loginImmutableSuffix')}
         </div>
