@@ -1,0 +1,489 @@
+{
+  "style": "Use case: stylized-concept. Production asset for Unit Game economic strategy. Generate ONE square illustration, edge-to-edge scene, no border or captions. The supplied board is ONLY a STYLE reference; use its first warehouse panel's camera and pixel scale. Authentic isometric pixel-art tycoon game scene, fixed bird's-eye 3/4 camera, crisp stepped pixels, tile-based environment, tiny NPC sprites, compact buildings. Native low-resolution look enlarged cleanly. Restrained palette ONLY warm near-black #17140f, chocolate #2a211a, tan #cbb98c, sand #e5d7ae, muted olive #81714d, subtle sage #9fc38f, dusty terracotta #ae8a7f, umber #59432c. Match reference precisely in viewpoint, texture and pixel density. Absolutely NO TEXT, letters, digits, prices, captions, logos, pseudo-writing or watermarks ANYWHERE including screens, papers, signs, packaging and clothes. Blank object surfaces; use only simple pictorial shapes on screens. No UI, no percentage signs. Not a cartoon, not smooth vector art, not painterly or 3D clay. Subject: ",
+  "reference": "Approved isometric pixel-art style board; see workspace output/unitgame-art/style-reference.png",
+  "scenes": {
+    "research": "Customer discovery: cutaway office meeting nook, tiny researcher interviewing two customer sprites across round table, blank clipboard and simple geometric product prototypes.",
+    "raise_price": "Shopkeeper adjusting plain hanging price tags on neatly shelved boxes; taller stacks of blank gold coins beside products, two customers comparing items. No writing or currency marks.",
+    "supplier": "New supplier's small delivery truck unloading plain boxes, owner comparing two product samples on receiving table at shop entrance.",
+    "ads": "Tiny film crew shooting a product promotion in cutaway shop: tripod camera, ring light, boxed product on table, owner behind counter and creator holding phone.",
+    "ops_opt": "Cutaway busy office with neat linked workstations and organized document trays, worker moving boxes along efficient clear path replacing a tangled pile of blank papers.",
+    "cut_fixed": "Compact shared office: several workers using a small bank of desks while a partition closes off an empty room, stacked unused chairs.",
+    "cut_people": "Cutaway marketing office with empty desks and one departing tiny worker carrying a plain cardboard box, remaining colleague at computer.",
+    "pr_crisis": "Shop counter with two dissatisfied customer sprites returning plain boxes, shopkeeper listening, tiny empty speech bubbles without any glyphs.",
+    "support": "Small customer support room with headset operators at computers, shelves of products and friendly customer at help counter; screens blank.",
+    "referral": "One customer bringing a friend through small shop entrance, shopkeeper handing a plain gift box to them, a short queue behind.",
+    "upsell": "Shopkeeper offering a larger bundle of plain packaged products to customer at counter, smaller single item beside it.",
+    "outage": "Cutaway server room with dark racks and disconnected cable, maintenance worker crouching at open rack, no symbols or text.",
+    "sales_rep": "Tiny salesperson demonstrating plain product samples to customer across shop counter with small display table.",
+    "trial": "Customer testing a product on demonstration table in shop, assistant nearby, trial boxes neatly arranged, no labels.",
+    "feature": "Workshop in cutaway small business, developer at screen with geometric blocks and technician adding a new module to a compact product.",
+    "seo": "Small office where worker arranges a simple branching path of blank cards toward a storefront model; monitor shows only geometric magnifying-glass pictogram without text.",
+    "social_campaign": "Marketing workstation with three blank-screen phones on stands, tiny marketer and creator photographing a product, only pictorial photos on screens.",
+    "team_hire": "Cutaway small office, existing team welcoming a new tiny worker to prepared empty desk with computer and potted plant.",
+    "product_update": "Design workshop with old plain product on one table and refined new version on another, two tiny designers, swatches without lettering.",
+    "office_cut": "Small office with desk lamps and equipment switched off in empty half, compact occupied work area and plain coin pile on table.",
+    "investor_offer": "Cutaway meeting room, tiny founder and investor discussing miniature storefront on table with plain coin stacks and blank documents.",
+    "grant_program": "Civic office counter, official handing founder a plain unmarked folder and modest stack of coins, potted plant and columned architecture.",
+    "loan_offer": "Bank office with small business owner across desk from banker, plain coin stacks moving toward miniature shop, blank unsigned paper.",
+    "partner_deal": "Two tiny entrepreneurs shaking hands between adjacent small shops connected by a tiled walkway, plain boxes exchanged.",
+    "cost_optimization": "Business storeroom being efficiently reorganized, worker removing redundant crates and arranging neat shelves, visible small plain coin reserve.",
+    "content_blog": "Cutaway content studio, worker at computer with blank page-shaped panel and a product photographer at desk, no letter-like strokes.",
+    "discount_campaign": "Busy shop with queue of tiny customers, bulk plain products on shelves and counter, blank hanging tag, subtle sage floor queue tiles.",
+    "outsourcing": "Two small cutaway offices across a walkway, accountant at desk receiving a plain folder from shop owner, abacus and blank papers.",
+    "new_equipment": "Factory workshop installing new compact olive machine, technician carrying tool and owner watching, crates and workbench.",
+    "customer_survey": "Shop exit with researcher holding blank clipboard and asking tiny customers about a plain product, empty speech bubbles.",
+    "new_region": "Two compact shop buildings across a winding tiled road, delivery van travelling from established shop toward new storefront, no maps with text.",
+    "training": "Cutaway training room, four tiny team sprites seated facing instructor and blank demonstration board with only three colored geometric shapes.",
+    "eco_packaging": "Packing workshop, worker folding plain recycled kraft boxes, olive plant, paper bundles, cardboard replacing plain plastic sleeves.",
+    "price_experiment": "Shop cutaway with two identical product displays and two blank hanging tags, customers choosing between them, differently sized coin piles.",
+    "ads_platform": "Tiny marketer at workstation connecting camera and phone displaying only product picture, simple geometric dashboard blocks without letters.",
+    "gateway_fees": "Checkout counter, customer using a plain bank card on terminal, a small portion of blank coins diverted into separate tray.",
+    "crm_automation": "Cutaway office with connected workstations, worker overseeing tidy conveyor of plain folders and customer portrait tiles, absolutely no writing.",
+    "warehouse_move": "Warehouse relocation to countryside: compact warehouse olive roof, loading bay, boxes, dusty van, worker and sage placement footprint.",
+    "energy_audit": "Workshop technician examining pipes and electricity meter with BLANK face; insulated warehouse, efficient ceiling lamps, small olive solar panels.",
+    "tax_scheme": "Accountant reorganizing two stacks of blank folders and plain coins at desk in cutaway small office, owner comparing options.",
+    "support_bot": "Support workspace with small friendly boxy robot assistant next to headset operator, blank monitor with simple geometric chat shapes.",
+    "annual_ads_contract": "Business meeting over a long rolled blank contract with no marks, miniature billboard showing only a plain product silhouette, founder and marketer.",
+    "supplier_credit": "Supplier unloading plain crates at shop, owner accepting boxes while a closed unmarked calendar-shaped object sits by coin tray.",
+    "lean_inventory": "Warehouse with a few efficiently arranged plain boxes, generous clear shelf space, tiny worker carrying one crate toward delivery door.",
+    "salary_review": "Cutaway office where owner distributes plain coin stacks to three tiny employees, desks and muted olive plants.",
+    "logistics_route": "Compact isometric neighborhood with warehouse, shop and delivery van on efficient tiled connecting road, sage route highlight without glyphs.",
+    "payment_processing": "Shop counter with old payment terminal beside new terminal, customer paying with plain blank card, owner collecting plain coins.",
+    "internal_tools": "Small software workshop, worker building a compact custom device at workbench instead of several rented units boxed on shelf.",
+    "warehouse_robot": "Warehouse with compact olive mobile robot carrying plain cardboard boxes between shelves while tiny worker oversees.",
+    "finance_outsource": "External finance office, accountant reviewing plain coin stacks and blank folders for small business owner, simple geometric abacus.",
+    "price_indexation": "Shop counter with product boxes and incremental stairs of plain coin stacks, owner updating BLANK shelf tags, customer watching.",
+    "supplier_change": "Two delivery trucks at receiving dock, owner checking incoming plain boxes from new supplier while old truck leaves.",
+    "partial_remote": "Cutaway office on one side and home work nook on other connected by subtle sage tile path, tiny workers at blank-screen laptops.",
+    "market_boom": "Thriving shopping street, several tiny customers queue at compact shop, delivery worker with boxes, busy but readable tycoon scene.",
+    "ad_ban": "Small shop with blank roadside billboard physically covered by plain dark cloth, marketer holding switched-off camera, fewer passersby.",
+    "competitor_exit": "Two neighboring shops, one closed with blank shutters and boxed inventory, customers walking into the other open olive-awning shop.",
+    "ad_prices_drop": "Small outdoor advertising stall with blank product picture billboard, marketer paying fewer plain coins than tall unused coin pile on desk.",
+    "supplier_inflation": "Warehouse receiving bay with boxes and increasing stacks of plain coins at supplier desk, concerned tiny shop owner.",
+    "major_competitor": "Very large chain warehouse-store looming beside a tiny independent shop, customers entering larger store, both signs completely blank.",
+    "online_market_growth": "Packing workshop with many plain orders represented by blank parcels, workers packing beside computers showing simple box silhouettes."
+  },
+  "generation": "Built-in image_gen; one generation per asset, no text inside illustrations.",
+  "assets": [
+    {
+      "id": "research",
+      "module": "cards.js",
+      "file": "research.webp",
+      "bytes": 90230,
+      "scene": "Customer discovery: cutaway office meeting nook, tiny researcher interviewing two customer sprites across round table, blank clipboard and simple geometric product prototypes."
+    },
+    {
+      "id": "raise_price",
+      "module": "cards.js",
+      "file": "raise_price.webp",
+      "bytes": 102894,
+      "scene": "Shopkeeper adjusting plain hanging price tags on neatly shelved boxes; taller stacks of blank gold coins beside products, two customers comparing items. No writing or currency marks."
+    },
+    {
+      "id": "supplier",
+      "module": "cards.js",
+      "file": "supplier.webp",
+      "bytes": 93854,
+      "scene": "New supplier's small delivery truck unloading plain boxes, owner comparing two product samples on receiving table at shop entrance."
+    },
+    {
+      "id": "ads",
+      "module": "cards.js",
+      "file": "ads.webp",
+      "bytes": 100008,
+      "scene": "Tiny film crew shooting a product promotion in cutaway shop: tripod camera, ring light, boxed product on table, owner behind counter and creator holding phone."
+    },
+    {
+      "id": "ops_opt",
+      "module": "cards.js",
+      "file": "ops_opt.webp",
+      "bytes": 118456,
+      "scene": "Cutaway busy office with neat linked workstations and organized document trays, worker moving boxes along efficient clear path replacing a tangled pile of blank papers."
+    },
+    {
+      "id": "cut_fixed",
+      "module": "cards.js",
+      "file": "cut_fixed.webp",
+      "bytes": 99490,
+      "scene": "Compact shared office: several workers using a small bank of desks while a partition closes off an empty room, stacked unused chairs."
+    },
+    {
+      "id": "cut_people",
+      "module": "cards.js",
+      "file": "cut_people.webp",
+      "bytes": 97248,
+      "scene": "Cutaway marketing office with empty desks and one departing tiny worker carrying a plain cardboard box, remaining colleague at computer."
+    },
+    {
+      "id": "pr_crisis",
+      "module": "cards.js",
+      "file": "pr_crisis.webp",
+      "bytes": 94804,
+      "scene": "Shop counter with two dissatisfied customer sprites returning plain boxes, shopkeeper listening, tiny empty speech bubbles without any glyphs."
+    },
+    {
+      "id": "support",
+      "module": "cards.js",
+      "file": "support.webp",
+      "bytes": 106006,
+      "scene": "Small customer support room with headset operators at computers, shelves of products and friendly customer at help counter; screens blank."
+    },
+    {
+      "id": "referral",
+      "module": "cards.js",
+      "file": "referral.webp",
+      "bytes": 104372,
+      "scene": "One customer bringing a friend through small shop entrance, shopkeeper handing a plain gift box to them, a short queue behind."
+    },
+    {
+      "id": "upsell",
+      "module": "cards.js",
+      "file": "upsell.webp",
+      "bytes": 97750,
+      "scene": "Shopkeeper offering a larger bundle of plain packaged products to customer at counter, smaller single item beside it."
+    },
+    {
+      "id": "outage",
+      "module": "cards.js",
+      "file": "outage.webp",
+      "bytes": 102790,
+      "scene": "Cutaway server room with dark racks and disconnected cable, maintenance worker crouching at open rack, no symbols or text."
+    },
+    {
+      "id": "sales_rep",
+      "module": "cards.js",
+      "file": "sales_rep.webp",
+      "bytes": 90062,
+      "scene": "Tiny salesperson demonstrating plain product samples to customer across shop counter with small display table."
+    },
+    {
+      "id": "trial",
+      "module": "cards.js",
+      "file": "trial.webp",
+      "bytes": 93928,
+      "scene": "Customer testing a product on demonstration table in shop, assistant nearby, trial boxes neatly arranged, no labels."
+    },
+    {
+      "id": "feature",
+      "module": "cards.js",
+      "file": "feature.webp",
+      "bytes": 108474,
+      "scene": "Workshop in cutaway small business, developer at screen with geometric blocks and technician adding a new module to a compact product."
+    },
+    {
+      "id": "seo",
+      "module": "cards.js",
+      "file": "seo.webp",
+      "bytes": 102112,
+      "scene": "Small office where worker arranges a simple branching path of blank cards toward a storefront model; monitor shows only geometric magnifying-glass pictogram without text."
+    },
+    {
+      "id": "social_campaign",
+      "module": "cards.js",
+      "file": "social_campaign.webp",
+      "bytes": 97698,
+      "scene": "Marketing workstation with three blank-screen phones on stands, tiny marketer and creator photographing a product, only pictorial photos on screens."
+    },
+    {
+      "id": "team_hire",
+      "module": "cards.js",
+      "file": "team_hire.webp",
+      "bytes": 96072,
+      "scene": "Cutaway small office, existing team welcoming a new tiny worker to prepared empty desk with computer and potted plant."
+    },
+    {
+      "id": "product_update",
+      "module": "cards.js",
+      "file": "product_update.webp",
+      "bytes": 115682,
+      "scene": "Design workshop with old plain product on one table and refined new version on another, two tiny designers, swatches without lettering."
+    },
+    {
+      "id": "office_cut",
+      "module": "cards.js",
+      "file": "office_cut.webp",
+      "bytes": 96842,
+      "scene": "Small office with desk lamps and equipment switched off in empty half, compact occupied work area and plain coin pile on table."
+    },
+    {
+      "id": "investor_offer",
+      "module": "cards.js",
+      "file": "investor_offer.webp",
+      "bytes": 97264,
+      "scene": "Cutaway meeting room, tiny founder and investor discussing miniature storefront on table with plain coin stacks and blank documents."
+    },
+    {
+      "id": "grant_program",
+      "module": "cards.js",
+      "file": "grant_program.webp",
+      "bytes": 101434,
+      "scene": "Civic office counter, official handing founder a plain unmarked folder and modest stack of coins, potted plant and columned architecture."
+    },
+    {
+      "id": "loan_offer",
+      "module": "cards.js",
+      "file": "loan_offer.webp",
+      "bytes": 105870,
+      "scene": "Bank office with small business owner across desk from banker, plain coin stacks moving toward miniature shop, blank unsigned paper."
+    },
+    {
+      "id": "partner_deal",
+      "module": "cards.js",
+      "file": "partner_deal.webp",
+      "bytes": 102552,
+      "scene": "Two tiny entrepreneurs shaking hands between adjacent small shops connected by a tiled walkway, plain boxes exchanged."
+    },
+    {
+      "id": "cost_optimization",
+      "module": "cards.js",
+      "file": "cost_optimization.webp",
+      "bytes": 99458,
+      "scene": "Business storeroom being efficiently reorganized, worker removing redundant crates and arranging neat shelves, visible small plain coin reserve."
+    },
+    {
+      "id": "content_blog",
+      "module": "cards.js",
+      "file": "content_blog.webp",
+      "bytes": 99658,
+      "scene": "Cutaway content studio, worker at computer with blank page-shaped panel and a product photographer at desk, no letter-like strokes."
+    },
+    {
+      "id": "discount_campaign",
+      "module": "cards.js",
+      "file": "discount_campaign.webp",
+      "bytes": 103698,
+      "scene": "Busy shop with queue of tiny customers, bulk plain products on shelves and counter, blank hanging tag, subtle sage floor queue tiles."
+    },
+    {
+      "id": "outsourcing",
+      "module": "cards.js",
+      "file": "outsourcing.webp",
+      "bytes": 114704,
+      "scene": "Two small cutaway offices across a walkway, accountant at desk receiving a plain folder from shop owner, abacus and blank papers."
+    },
+    {
+      "id": "new_equipment",
+      "module": "cards.js",
+      "file": "new_equipment.webp",
+      "bytes": 93788,
+      "scene": "Factory workshop installing new compact olive machine, technician carrying tool and owner watching, crates and workbench."
+    },
+    {
+      "id": "customer_survey",
+      "module": "cards.js",
+      "file": "customer_survey.webp",
+      "bytes": 108494,
+      "scene": "Shop exit with researcher holding blank clipboard and asking tiny customers about a plain product, empty speech bubbles."
+    },
+    {
+      "id": "new_region",
+      "module": "cards.js",
+      "file": "new_region.webp",
+      "bytes": 126356,
+      "scene": "Two compact shop buildings across a winding tiled road, delivery van travelling from established shop toward new storefront, no maps with text."
+    },
+    {
+      "id": "training",
+      "module": "cards.js",
+      "file": "training.webp",
+      "bytes": 98160,
+      "scene": "Cutaway training room, four tiny team sprites seated facing instructor and blank demonstration board with only three colored geometric shapes."
+    },
+    {
+      "id": "eco_packaging",
+      "module": "cards.js",
+      "file": "eco_packaging.webp",
+      "bytes": 104358,
+      "scene": "Packing workshop, worker folding plain recycled kraft boxes, olive plant, paper bundles, cardboard replacing plain plastic sleeves."
+    },
+    {
+      "id": "price_experiment",
+      "module": "cards.js",
+      "file": "price_experiment.webp",
+      "bytes": 101854,
+      "scene": "Shop cutaway with two identical product displays and two blank hanging tags, customers choosing between them, differently sized coin piles."
+    },
+    {
+      "id": "ads_platform",
+      "module": "cards.js",
+      "file": "ads_platform.webp",
+      "bytes": 100632,
+      "scene": "Tiny marketer at workstation connecting camera and phone displaying only product picture, simple geometric dashboard blocks without letters."
+    },
+    {
+      "id": "gateway_fees",
+      "module": "cards.js",
+      "file": "gateway_fees.webp",
+      "bytes": 95128,
+      "scene": "Checkout counter, customer using a plain bank card on terminal, a small portion of blank coins diverted into separate tray."
+    },
+    {
+      "id": "crm_automation",
+      "module": "cards.js",
+      "file": "crm_automation.webp",
+      "bytes": 104656,
+      "scene": "Cutaway office with connected workstations, worker overseeing tidy conveyor of plain folders and customer portrait tiles, absolutely no writing."
+    },
+    {
+      "id": "warehouse_move",
+      "module": "cards.js",
+      "file": "warehouse_move.webp",
+      "bytes": 84612,
+      "scene": "Warehouse relocation to countryside: compact warehouse olive roof, loading bay, boxes, dusty van, worker and sage placement footprint."
+    },
+    {
+      "id": "energy_audit",
+      "module": "cards.js",
+      "file": "energy_audit.webp",
+      "bytes": 102790,
+      "scene": "Workshop technician examining pipes and electricity meter with BLANK face; insulated warehouse, efficient ceiling lamps, small olive solar panels."
+    },
+    {
+      "id": "tax_scheme",
+      "module": "cards.js",
+      "file": "tax_scheme.webp",
+      "bytes": 98602,
+      "scene": "Accountant reorganizing two stacks of blank folders and plain coins at desk in cutaway small office, owner comparing options."
+    },
+    {
+      "id": "support_bot",
+      "module": "cards.js",
+      "file": "support_bot.webp",
+      "bytes": 102734,
+      "scene": "Support workspace with small friendly boxy robot assistant next to headset operator, blank monitor with simple geometric chat shapes."
+    },
+    {
+      "id": "annual_ads_contract",
+      "module": "cards.js",
+      "file": "annual_ads_contract.webp",
+      "bytes": 104094,
+      "scene": "Business meeting over a long rolled blank contract with no marks, miniature billboard showing only a plain product silhouette, founder and marketer."
+    },
+    {
+      "id": "supplier_credit",
+      "module": "cards.js",
+      "file": "supplier_credit.webp",
+      "bytes": 105848,
+      "scene": "Supplier unloading plain crates at shop, owner accepting boxes while a closed unmarked calendar-shaped object sits by coin tray."
+    },
+    {
+      "id": "lean_inventory",
+      "module": "cards.js",
+      "file": "lean_inventory.webp",
+      "bytes": 76182,
+      "scene": "Warehouse with a few efficiently arranged plain boxes, generous clear shelf space, tiny worker carrying one crate toward delivery door."
+    },
+    {
+      "id": "salary_review",
+      "module": "cards.js",
+      "file": "salary_review.webp",
+      "bytes": 94486,
+      "scene": "Cutaway office where owner distributes plain coin stacks to three tiny employees, desks and muted olive plants."
+    },
+    {
+      "id": "logistics_route",
+      "module": "cards.js",
+      "file": "logistics_route.webp",
+      "bytes": 122848,
+      "scene": "Compact isometric neighborhood with warehouse, shop and delivery van on efficient tiled connecting road, sage route highlight without glyphs."
+    },
+    {
+      "id": "payment_processing",
+      "module": "cards.js",
+      "file": "payment_processing.webp",
+      "bytes": 97284,
+      "scene": "Shop counter with old payment terminal beside new terminal, customer paying with plain blank card, owner collecting plain coins."
+    },
+    {
+      "id": "internal_tools",
+      "module": "cards.js",
+      "file": "internal_tools.webp",
+      "bytes": 100648,
+      "scene": "Small software workshop, worker building a compact custom device at workbench instead of several rented units boxed on shelf."
+    },
+    {
+      "id": "warehouse_robot",
+      "module": "cards.js",
+      "file": "warehouse_robot.webp",
+      "bytes": 83392,
+      "scene": "Warehouse with compact olive mobile robot carrying plain cardboard boxes between shelves while tiny worker oversees."
+    },
+    {
+      "id": "finance_outsource",
+      "module": "cards.js",
+      "file": "finance_outsource.webp",
+      "bytes": 106464,
+      "scene": "External finance office, accountant reviewing plain coin stacks and blank folders for small business owner, simple geometric abacus."
+    },
+    {
+      "id": "price_indexation",
+      "module": "cards.js",
+      "file": "price_indexation.webp",
+      "bytes": 98328,
+      "scene": "Shop counter with product boxes and incremental stairs of plain coin stacks, owner updating BLANK shelf tags, customer watching."
+    },
+    {
+      "id": "supplier_change",
+      "module": "cards.js",
+      "file": "supplier_change.webp",
+      "bytes": 89078,
+      "scene": "Two delivery trucks at receiving dock, owner checking incoming plain boxes from new supplier while old truck leaves."
+    },
+    {
+      "id": "partial_remote",
+      "module": "cards.js",
+      "file": "partial_remote.webp",
+      "bytes": 117544,
+      "scene": "Cutaway office on one side and home work nook on other connected by subtle sage tile path, tiny workers at blank-screen laptops."
+    },
+    {
+      "id": "market_boom",
+      "module": "events.js",
+      "file": "market_boom.webp",
+      "bytes": 127598,
+      "scene": "Thriving shopping street, several tiny customers queue at compact shop, delivery worker with boxes, busy but readable tycoon scene."
+    },
+    {
+      "id": "ad_ban",
+      "module": "events.js",
+      "file": "ad_ban.webp",
+      "bytes": 95594,
+      "scene": "Small shop with blank roadside billboard physically covered by plain dark cloth, marketer holding switched-off camera, fewer passersby."
+    },
+    {
+      "id": "competitor_exit",
+      "module": "events.js",
+      "file": "competitor_exit.webp",
+      "bytes": 103760,
+      "scene": "Two neighboring shops, one closed with blank shutters and boxed inventory, customers walking into the other open olive-awning shop."
+    },
+    {
+      "id": "ad_prices_drop",
+      "module": "events.js",
+      "file": "ad_prices_drop.webp",
+      "bytes": 86080,
+      "scene": "Small outdoor advertising stall with blank product picture billboard, marketer paying fewer plain coins than tall unused coin pile on desk."
+    },
+    {
+      "id": "supplier_inflation",
+      "module": "events.js",
+      "file": "supplier_inflation.webp",
+      "bytes": 83990,
+      "scene": "Warehouse receiving bay with boxes and increasing stacks of plain coins at supplier desk, concerned tiny shop owner."
+    },
+    {
+      "id": "major_competitor",
+      "module": "events.js",
+      "file": "major_competitor.webp",
+      "bytes": 117720,
+      "scene": "Very large chain warehouse-store looming beside a tiny independent shop, customers entering larger store, both signs completely blank."
+    },
+    {
+      "id": "online_market_growth",
+      "module": "events.js",
+      "file": "online_market_growth.webp",
+      "bytes": 125336,
+      "scene": "Packing workshop with many plain orders represented by blank parcels, workers packing beside computers showing simple box silhouettes."
+    }
+  ]
+}

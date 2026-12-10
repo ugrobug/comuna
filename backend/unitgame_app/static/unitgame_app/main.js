@@ -5,13 +5,13 @@ if (tg) {
 }
 
 // Импорты из соседних файлов. Сохраняю ваши имена: card.js и event.js.
-import { deck }    from './cards.js?v=20261018';
-import { events }  from './events.js?v=20261018-events';
+import { deck }    from './cards.js?v=20261210-pixel';
+import { events }  from './events.js?v=20261210-pixel';
 import { INITIAL, UNIT_BAR_NORM } from './constants.js';
 import { DecisionDeck } from './decision-deck.js?v=20261018-fixed';
 
 // База для изображений
-const IMG_BASE = "/static/unitgame_app/img/";
+const IMG_BASE = "/static/unitgame_app/img/pixel-v1/";
 const SITE_URL = 'https://suphub.vc/unitgame/';
 const COMMUNITY_URL = 'https://comuna.ru/comuns/unit-game/';
 
@@ -114,18 +114,7 @@ function completeSession(resultCode) {
   setTimeout(updateHudHeight, 200);
 })();
 
-// Прелоад изображений из карт и событий
-const preload = [...new Set([
-  ...deck.map(c => c.img).filter(Boolean),
-  ...events.map(e => e.img).filter(Boolean),
-])];
-preload.forEach(name => {
-  const link = document.createElement('link');
-  link.rel = 'preload';
-  link.as  = 'image';
-  link.href = IMG_BASE + name;
-  document.head.appendChild(link);
-});
+// Загружаем иллюстрацию текущей карточки, а не всю колоду при старте.
 
 // Утилиты
 const clone  = (o)=> (typeof structuredClone==='function' ? structuredClone(o) : JSON.parse(JSON.stringify(o)));
@@ -345,6 +334,7 @@ function renderEvent(ev){
       <div class="event-type">${ev.type || 'neutral'}</div>
     </div>
     <div class="event-title">${ev.title}</div>
+    ${ev.img ? `<div class="event-portrait"><img src="${IMG_BASE + ev.img}" width="640" height="640" alt="" decoding="async" fetchpriority="high"></div>` : ''}
     <div class="event-text">${ev.text}</div>
     <div class="event-actions">
       <button class="btn btn-primary" data-role="event-ok">Ок</button>
@@ -377,7 +367,7 @@ function renderCard(c){
     </div>
 
     <div class="portrait">
-      ${c.img ? `<img src="${IMG_BASE + c.img}" alt="" style="width:100%;height:auto;border-radius:12px;">` : ''}
+      ${c.img ? `<img src="${IMG_BASE + c.img}" width="640" height="640" alt="" decoding="async" fetchpriority="high">` : ''}
     </div>
 
     <div class="title">${c.title}</div>
